@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+  }
+
+  ::selection {
+    @apply bg-blue-500 text-white;
+  }
+}
+
+@layer components {
+
+  /* =========================
+     CONTAINER
+  ========================= */
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 lg:px-8;
+  }
+
+  /* =========================
+     BUTTONS
+  ========================= */
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center
+    px-6 py-3 rounded-xl
+    bg-blue-500 hover:bg-blue-600
+    text-white font-medium
+    transition-all duration-300;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center
+    px-6 py-3 rounded-xl
+    border border-white/10
+    bg-white/5 hover:bg-white/10
+    text-white font-medium
+    transition-all duration-300;
+  }
+
+  /* =========================
+     SECTION
+  ========================= */
+
+  .section-padding {
+    @apply py-24;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl
+    font-bold leading-tight;
+  }
+
+  .section-subtitle {
+    @apply mt-4 text-slate-400
+    max-w-2xl leading-relaxed;
+  }
+
+  /* =========================
+     CARD
+  ========================= */
+
+  .card {
+    @apply bg-slate-900/70
+    border border-white/10
+    rounded-2xl
+    p-6
+    transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:border-blue-500/40
+    hover:-translate-y-1;
+  }
+
+  /* =========================
+     BADGE
+  ========================= */
+
+  .badge {
+    @apply inline-flex items-center
+    px-4 py-2 rounded-full
+    bg-blue-500/10
+    border border-blue-500/20
+    text-blue-400 text-sm font-medium;
+  }
+
+}
